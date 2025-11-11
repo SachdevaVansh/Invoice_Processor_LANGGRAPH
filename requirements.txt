@@ -1,0 +1,12 @@
+euriai
+langchain
+langgraph
+langchain-core
+langchain-community
+pyppeteer
+python-dotenv
+easyocr
+pillow
+sqlite-utils
+pandas 
+torch 
